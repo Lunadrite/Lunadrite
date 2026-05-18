@@ -1,6 +1,6 @@
 # 🐦‍⬛ Lunadrite
 
-All of my projects are built buily by me from the ground up! I love making projects so i end up having alot of repos haha please enjoy my repos i put alot of time into all of them!
+Self-taught developer focused on C++, graphics programming, web development, and low-level systems concepts. I enjoy building educational and experimental projects while continuously improving my software engineering skills.
 
 ## Languages and Tools
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm,cs,cpp,py,ae,au,ps,pr,bun,figma,arch,vscode)](https://skillicons.dev)
