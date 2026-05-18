@@ -7,4 +7,4 @@ All of my projects are built buily by me from the ground up! I love making proje
 
 # 
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=lunadrite&show_icons=true&theme=nightowl)
+![Lunadrite's GitHub stats](https://github-readme-stats.vercel.app/api?username=Lunadrite&show_icons=true&theme=nightowl)
