@@ -7,4 +7,4 @@ All of my projects are built buily by me from the ground up! I love making proje
 
 # 
 
-![Lunadrite's GitHub stats](https://github-readme-stats.vercel.app/api?username=Lunadrite&show_icons=true&theme=nightowl)
+[![Lunadrites's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Lunadrite)](https://github.com/pranesh-2005/github-readme-stats-fast)
